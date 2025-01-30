@@ -1,4 +1,4 @@
-30/01/2025
+# 30/01/2025
 ### Participants
 Ana, Laura, Paula, Manuel, Pablo y Samuel
 ### Agreements
