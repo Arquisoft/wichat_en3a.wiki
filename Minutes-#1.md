@@ -9,3 +9,4 @@ Ana, Laura, Paula, Manuel, Pablo y Samuel
 * Samuel is going to research about wikidata
 ### Decisions
 * We decided to use a whatsapp group as a secondary way of communication
+* We discussed participating in the empathy contest, we'll see more about it next week with more information about the databases
