@@ -1,6 +1,6 @@
 # 30/01/2025
 ### Participants
-Ana, Laura, Paula, Manuel, Pablo y Samuel
+Ana, Laura, Paula, Manuel, Pablo and Samuel
 ### Agreements
 * Paula and Ana are going to check last year projects to see if we are going to use them
 * Manuel is going to research about LLMs
