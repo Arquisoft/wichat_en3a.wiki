@@ -1,3 +1,5 @@
+### 06/02/2025
+
 ## Participants
 Ana, Laura, Paula, Manuel, Pablo and Samuel
 
