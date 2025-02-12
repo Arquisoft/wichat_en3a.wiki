@@ -4,7 +4,7 @@
 Ana, Laura, Paula, Manuel, Pablo and Samuel
 
 ## Agreements
-* Research further about monmgodb, all of the members of the team.
+* Research further about mongodb, all of the members of the team. -> [Issue #18](https://github.com/Arquisoft/wichat_en3a/issues/18)
 * Create the documentation: -> [Issue #11](https://github.com/Arquisoft/wichat_en3a/issues/11)
   * Part 1 of the documentation Ana, Samuel -> [Issue #14](https://github.com/Arquisoft/wichat_en3a/issues/14)
   * Part 2 of the documentation Laura, Pablo -> [Issue #13](https://github.com/Arquisoft/wichat_en3a/issues/13) 
