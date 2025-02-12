@@ -5,12 +5,13 @@ Ana, Laura, Paula, Manuel, Pablo and Samuel
 
 ## Agreements
 * Research further about monmgodb, all of the members of the team.
-* Part 1 of the documentation Ana, Samuel
-* Part 2 of the documentation Laura, Pablo 
-* Part 3 of the documentation Paula, Manuel
-* Part 4 of the documentation Samuel, Ana
-* Part 5 of the documentation Pablo, Laura
-* Part 6 of the documentation Manuel, Paula
+* Create the documentation: -> [Issue #11](https://github.com/Arquisoft/wichat_en3a/issues/11)
+  * Part 1 of the documentation Ana, Samuel -> [Issue #14](https://github.com/Arquisoft/wichat_en3a/issues/14)
+  * Part 2 of the documentation Laura, Pablo -> [Issue #13](https://github.com/Arquisoft/wichat_en3a/issues/13) 
+  * Part 3 of the documentation Paula, Manuel -> [Issue #16](https://github.com/Arquisoft/wichat_en3a/issues/16)
+  * Part 4 of the documentation Samuel, Ana -> [Issue #15](https://github.com/Arquisoft/wichat_en3a/issues/15)
+  * Part 5 of the documentation Pablo, Laura -> [Issue #12](https://github.com/Arquisoft/wichat_en3a/issues/12)
+  * Part 6 of the documentation Manuel, Paula -> [Issue #17](https://github.com/Arquisoft/wichat_en3a/issues/17)
 
 ## Review state of tasks from past meetings  
 * We are almost done checking last year projects but we still need to choose if we will use them.
