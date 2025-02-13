@@ -1,6 +1,6 @@
 # 13/02/2025
 ### Participants
-Turabi,Ana, Laura, Paula, Manuel, Pablo and Samuel
+Turabi, Ana, Laura, Paula, Manuel, Pablo and Samuel
 ### Review state of task from previous meetings
 * There are still missing some parts of the documentation that are for architectural design decisions that have to be made in further meetings. (point 1,3,4,6)
 * The point 2 is finished but we must decide if docker shall be added to the constraints.
