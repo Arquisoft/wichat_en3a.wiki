@@ -4,9 +4,9 @@
 Ana, Laura, Paula, Manuel, Pablo and Samuel
 
 ## Agreements
-* Pablo will make the Architectural Decisions part of the documentation.
-* Manuel will make the Glossary part of the documentation
-* Samuel will make the Risks and technical debt part of the documentation.
+* Pablo will make the Architectural Decisions part of the documentation. -> [Issue #32](https://github.com/Arquisoft/wichat_en3a/issues/32)
+* Manuel will make the Glossary part of the documentation -> [Issue #22](https://github.com/Arquisoft/wichat_en3a/issues/22)
+* Samuel will make the Risks and technical debt part of the documentation. -> [Issue #27](https://github.com/Arquisoft/wichat_en3a/issues/27)
 
 ## Review state of tasks from past meetings 
 * Reviewed of Ana and Samuel's part from last week since we didn't have enough time to properly look at it last meeting.
