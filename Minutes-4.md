@@ -7,9 +7,9 @@ Turabi, Ana, Laura, Paula, Manuel, Pablo and Samuel
 * The point 5 is finished but when further decisions are taken the section will need to be revised.
 ### Agreements
 * Turabi will be researching about LLMs.
-* Ana and Laura game design and interface.
-* Pablo and Paula will be working on the architecture.
-* Samuel and Manuel are doing point 7.
+* Ana and Laura game design and interface. -> [Issue #21](https://github.com/Arquisoft/wichat_en3a/issues/21)
+* Pablo and Paula will be working on the architecture. -> [Issue #32](https://github.com/Arquisoft/wichat_en3a/issues/32)
+* Samuel and Manuel are doing point 7. -> [Issue #20](https://github.com/Arquisoft/wichat_en3a/issues/20)
 * We'll do a following up meeting.
 
 ### Decisions
