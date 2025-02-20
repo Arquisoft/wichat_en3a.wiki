@@ -3,7 +3,7 @@
 Ana, Paula, Manuel, Pablo, Samuel and Turabi
 
 # Agreements
-* Fix documentation
+* Fix documentation -> Turabi + Paula
 * SCRUM?
 * Prototype
 * Standard name commits and issues
