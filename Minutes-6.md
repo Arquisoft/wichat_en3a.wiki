@@ -1,6 +1,7 @@
 # 20/02/2025
+Minutes written by Paula
 # Participants
-Ana, Paula, Manuel, Pablo, Samuel and Turabi
+Ana, Paula, Manuel, Pablo, Samuel and Turab
 
 # Agreements
 * All should revise the self-reports so they have the issues and pull requests
