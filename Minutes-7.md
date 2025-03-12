@@ -6,7 +6,7 @@ Laura, Ana, Paula, Manuel, Pablo, and Turabi
 # Agreements
 * Paula and Turabi will keep working on the documentation
 * Turabi, Laura and Ana will keep working on the question service
-* Paula will help Samuel with the LLM service
+* Paula will help Samuel with the LLM service -> 
 * Manuel and Pablo will investigate Docker deployment for Spring applications and configure the project to use Docker
 * If Manuel and Pablo finish quickly the Docker configuration they will start working on the game logic
 
