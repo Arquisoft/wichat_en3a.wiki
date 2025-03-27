@@ -5,8 +5,11 @@ written by: Turabi
 Ana, Laura, Paula, Manuel, Samuel, Pablo and Turabi.
 
 # Decisions
-* Whole team is going to focus on testing this week.
-* Whole team will create presentation of the process, results after creating the tests.
+* Laura -> Wikidata tests
+* Pablo -> Fixing sonarcloud, doing presentation, fixing css etc.
+* Paula -> Unit test for webapp
+# Manuel -> Unit tests for userservice
+* Turabi, Ana, Samuel -> Acceptance tests for webapp
 
 # Agreements
 * We have finished creating application mostly
