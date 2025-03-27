@@ -8,7 +8,7 @@ Ana, Laura, Paula, Manuel, Samuel, Pablo and Turabi.
 * Laura -> Wikidata tests
 * Pablo -> Fixing sonarcloud, doing presentation, fixing css etc.
 * Paula -> Unit test for webapp
-# Manuel -> Unit tests for userservice
+* Manuel -> Unit tests for userservice
 * Turabi, Ana, Samuel -> Acceptance tests for webapp
 
 # Agreements
