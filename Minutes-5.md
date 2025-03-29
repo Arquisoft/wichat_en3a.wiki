@@ -1,4 +1,5 @@
 ## 18/02/2025
+Written by: Manuel
 
 ## Participants 
 Ana, Laura, Paula, Manuel, Pablo and Samuel
