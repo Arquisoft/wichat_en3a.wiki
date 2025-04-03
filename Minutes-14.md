@@ -11,7 +11,6 @@ Ana, Paula, Laura, Pablo, Manuel, Samuel y Turabi
 * Manuel will work on acceptance tests
 * Paula will work on the UI responsiveness and the internacionalization
 * Turabi will work on the load testing
-* Fix readme (second part and github actions screenshot)
 
 ## Decisions
 * We have to deploy at least once a week
@@ -20,7 +19,6 @@ Ana, Paula, Laura, Pablo, Manuel, Samuel y Turabi
 * We have to focus in imporving the code coverage and repetition
 * Try and keep the branches personal, no matter how many we have to create
 * The new game mode that Samuel will implement will be interactive with the LLM, the LLM will choose one thing from all the database and the user will have to guess what that thing is by asking the LLM questions
-* The new game mode that Ana will implement will be based in the popular game Wordle
 * We have to improve the UI
 
       Questions with long text sometimes overflow, especially with resolutions larger than 1080p
@@ -28,3 +26,6 @@ Ana, Paula, Laura, Pablo, Manuel, Samuel y Turabi
       Answer buttons should probably be smaller on phones so that they all fit in the screen without scrolling
       There is a weird space in the question screen when on a phone
       Question images look a bit small
+
+* Fix readme (second part and github actions screenshot)
+* The new game mode that Ana will implement will be based in the popular game Wordle
