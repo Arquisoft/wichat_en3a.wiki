@@ -9,8 +9,8 @@ Ana, Paula, Laura, Pablo, Manuel, Samuel y Turabi
 * Laura will work in improving the question's grammar taking into account the teacher's feedback
 * Ana will also implement a new game mode
 * Manuel will work on acceptance tests
-* Paula will work on the UI responsiveness and the internacionalization
-* Turabi will work on the load testing
+* Paula will work on the internacionalization
+* Turabi will work on the UI responsiveness
 
 ## Decisions
 * We have to deploy at least once a week
@@ -29,3 +29,4 @@ Ana, Paula, Laura, Pablo, Manuel, Samuel y Turabi
 
 * Fix readme (second part and github actions screenshot)
 * The new game mode that Ana will implement will be based in the popular game Wordle
+* We have to do load testing
