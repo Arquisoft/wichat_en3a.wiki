@@ -7,7 +7,7 @@ Ana, Laura, Paula, Manuel, Samuel, Pablo and Turabi
 # Decisions
 * The tests will be done by Laura, Ana and Turabi
 * The deployment will be done by Pablo and Samuel
-* The game logic will be done by Manuel and Paula
+* The game logic will be done by Manuel and Paula [Issue #78](https://github.com/Arquisoft/wichat_en3a/issues/78)
  
 # Agreements
 * Start developing tests, fixing the deployment and doing the game logic
