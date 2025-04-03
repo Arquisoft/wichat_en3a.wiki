@@ -10,8 +10,8 @@ Ana, Paula, Laura, Pablo, Manuel, Samuel y Turabi
 * Ana will also implement a new game mode
 * Manuel will work on acceptance tests
 * Paula will work on the UI responsiveness and the internacionalization
+* Turabi will work on the load testing
 * Fix readme (second part and github actions screenshot)
-* Do load testing
 
 ## Decisions
 * We have to deploy at least once a week
