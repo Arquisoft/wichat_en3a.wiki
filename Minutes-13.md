@@ -7,7 +7,7 @@ Ana, Laura, Paula, Manuel, Samuel, Pablo and Turabi.
 # Decisions
 * Laura -> Wikidata tests
 * Pablo -> Fixing sonarcloud, doing presentation, fixing css etc.
-* Paula -> Unit test for webapp, and helping with sonarcloud in case there is problems
+* Paula -> Unit test for webapp, and helping with sonarcloud in case there is problems [Issue #92](https://github.com/Arquisoft/wichat_en3a/issues/92)
 * Manuel -> Unit tests for userservice
 * Turabi, Ana, Samuel -> Acceptance tests for webapp
 
