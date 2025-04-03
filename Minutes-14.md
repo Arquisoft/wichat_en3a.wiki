@@ -5,7 +5,7 @@ Ana, Paula, Laura, Pablo, Manuel, Samuel y Turabi
 
 ## Agreements
 * Samuel has one week to implement a new game mode
-* Pablo will work in fixing the release and doing some tests
+* Pablo will work in fixing the release and doing some unit tests to improve code coverage
 * Laura will work in improving the question's grammar taking into account the teacher's feedback
 * Ana will also implement a new game mode
 * Fix readme (second part and github actions screenshot)
