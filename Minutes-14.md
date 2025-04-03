@@ -23,11 +23,7 @@ Ana, Paula, Laura, Pablo, Manuel, Samuel y Turabi
 * We have to improve the UI
 
       Questions with long text sometimes overflow, especially with resolutions larger than 1080p
-
       Scores table doesn't work on phones
-
       Answer buttons should probably be smaller on phones so that they all fit in the screen without scrolling
-
       There is a weird space in the question screen when on a phone
-
       Question images look a bit small
