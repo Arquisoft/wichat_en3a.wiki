@@ -26,6 +26,7 @@ Ana, Paula, Laura, Pablo, Manuel, Samuel y Turabi
       Answer buttons should probably be smaller on phones so that they all fit in the screen without scrolling
       There is a weird space in the question screen when on a phone
       Question images look a bit small
+      The answer button is not changing color to let the user know if the answer was right or wrong
 
 * Fix readme (second part and github actions screenshot)
 * The new game mode that Ana will implement will be based in the popular game Wordle
