@@ -9,7 +9,7 @@ Ana, Paula, Laura, Pablo, Manuel, Samuel y Turabi
 * Laura will work in improving the question's grammar taking into account the teacher's feedback
 * Ana will also implement a new game mode
 * Manuel will work on acceptance tests
-* Paula will work on the internacionalization
+* Paula will work on the internacionalization and doing load testing
 * Turabi will work on the UI responsiveness
 
 ## Decisions
