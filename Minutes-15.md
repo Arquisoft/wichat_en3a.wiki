@@ -28,6 +28,7 @@ Ana, Paula, Laura, Pablo, Manuel and Turabi
 * We will try to implement internationalization later on
 * Use cucumber with acceptance test later on
 * We will implement a multiplayer gamemode to compete with other players later on
+* We want to be able to choose more than one question category to play with
 
 
 
