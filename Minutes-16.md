@@ -10,6 +10,7 @@ Ana, Paula, Laura, Pablo, Manuel and Turabi
 * Ana will work on the global leaderboard.
 * Manuel will finish openAPI.
 * Paula will work on the internationalization. 
+* Turabi will add Cucumber to the acceptance tests in development.
 
 ## Decisions
 * We should try to deploy the application to check the changes.
