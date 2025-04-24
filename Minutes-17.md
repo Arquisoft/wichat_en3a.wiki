@@ -9,6 +9,7 @@ Ana, Paula, Laura, Pablo, Manuel and Turabi
 * Review documentation (specially diagrams, for the final delivery)
 * Finish all pending things for everyone: UI responsiveness -> Turabi, Multiplayer -> Pablo, Akinator (fix and tests) -> Paula, Multi-categories -> Laura, Load testing -> Paula
 * Doing the presentation (trying to sell it at the inroduction) -> Ana 
+* Thinking message when AI gives error
 * Doing a load page when the page takes long to load
 * Delete questions about logos due to having the solution in the image
 * Adding instructions to make easy for users to understand games
