@@ -4,6 +4,6 @@
 # Game modes
 ## One cattegory questions
 ## Wordle
-## Oracle's
+## Oracle's Veil
 # Wikidata access
 # Game demo
