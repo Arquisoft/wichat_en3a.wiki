@@ -13,6 +13,7 @@ Ana, Paula, Laura, Pablo, Manuel and Turabi
 * Doing a load page when the page takes long to load
 * Delete questions about logos due to having the solution in the image
 * Adding instructions to make easy for users to understand games
+* Add home button in menu, so it's easy access
 
 ## Decisions
 * End by Sunday-Early Monday the project
