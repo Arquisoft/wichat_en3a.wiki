@@ -6,4 +6,8 @@ Written by: Paula
 -fix akinator and tests
 -finishs the multiplayer
 -finish multi-categories
+-load testing
+-presentation > selling it
+-load page
+-borrar logo preguntas
 -
