@@ -4,7 +4,7 @@
 # Game modes
 ## One cattegory questions
 ## Custom game
-## Multiple cattegories game
+## All cattegories game
 ## Wordle
 ## Oracle's Veil
 # Wikidata access
